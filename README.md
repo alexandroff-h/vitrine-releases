@@ -18,4 +18,5 @@ You can inspect `install.sh` in this repository before running it. The installer
 `/Applications`, or `~/Applications` if that folder is not writable. It never needs sudo.
 Your existing library stays in `~/Library/Application Support/Vitrine`.
 
-After the first installation, use **Vitrine → Check for Updates…**.
+After the first installation, Vitrine looks for updates once a day and asks before it installs one.
+**Vitrine → Check for Updates…** looks right away. Builds older than 0.3.2 only look when asked.
