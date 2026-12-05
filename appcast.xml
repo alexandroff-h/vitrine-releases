@@ -6,6 +6,21 @@
         <description>Updates for Vitrine on macOS.</description>
         <language>en</language>
         <item>
+            <title>0.4.1</title>
+            <pubDate>Sun, 06 Dec 2026 01:34:30 +0200</pubDate>
+            <sparkle:version>4001</sparkle:version>
+            <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[When a trial or a plan ends, the lock screen now counts what you have here: your references, the calls your agents made and your Magic Captures. Agent calls include every link an agent saved before this version; Magic Captures count from this version on.
+
+All of it stays on this Mac whatever you choose.
+
+Stuck on sign-in or a payment? Get help on the sign-in screen writes to me directly.
+]]></description>
+            <enclosure url="https://github.com/alexandroff-h/vitrine-releases/releases/download/v0.4.1/Vitrine.zip" length="34292765" type="application/octet-stream" sparkle:edSignature="p1gB7ywJGhrIN/W+7kWnvDxzD4/VpFkTrUfDch46EKtizjYOCqZo/wN62cQVhxo1tZx0yW1Zp/QwCjQLnw32Dg=="/>
+        </item>
+        <item>
             <title>0.4.0</title>
             <pubDate>Sat, 05 Dec 2026 22:36:09 +0200</pubDate>
             <sparkle:version>4000</sparkle:version>
@@ -62,41 +77,6 @@ Tell me what breaks: reply to your invitation with what you tried, what you expe
 Apple Silicon and macOS 15 or newer. This beta is signed but not notarized.
 ]]></description>
             <enclosure url="https://github.com/alexandroff-h/vitrine-releases/releases/download/v0.3.2/Vitrine.zip" length="39850953" type="application/octet-stream" sparkle:edSignature="zG1dGcyaaqTrMplQlVPABsEoZ0aFjHz1wS5EMB3ak0IVG+YJbD9IszbpNWC5Z6Og56xzeB1q31DmGw36cQUBBA=="/>
-        </item>
-        <item>
-            <title>0.3.1</title>
-            <pubDate>Wed, 04 Nov 2026 23:46:04 +0200</pubDate>
-            <sparkle:version>3001</sparkle:version>
-            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[0.3.1 sets this release’s What’s New letter on the same paper as your welcome, with the ticket and the objects around it. If you are coming from 0.2.2, here is everything 0.3 brings.
-
-Code is a reference now. Paste or drop a React component, an HTML snippet, an SVG or a SwiftUI view, or paste a CodePen link. On the canvas it sits still, like any picture. Open it and it runs live: Adjust changes its props, CSS variables or preview values, and Code shows the source to read and copy. Packages from npm and components from UI kits such as Untitled UI and shadcn/ui are fetched as the reference is drawn, so they need a connection. SwiftUI is compiled on your Mac and needs Xcode or the Command Line Tools. Magic Capture can also keep a control or a card from a web page as code.
-
-Lottie and SVG motion. Drop a .json or .lottie file, or paste a LottieFiles or Lottielab link. On the canvas, animations hold still, so a board never moves while you think. Open one and it plays from its first frame.
-
-Vitrine can read your references. Choose a reader in Settings › Reading and it describes each reference, suggests tags and notes the words printed in it. Reading is off until you choose. Qwen reads on your Mac after a 1 GB download; Claude Code and Codex read with your own plan and send the pictures to Anthropic or OpenAI, so they ask first and read only when you press Read. On macOS 27 with Apple Intelligence, On this Mac reads without a download.
-
-Find a picture by what’s in it. Once a reader is on, ⌘K also searches what Vitrine sees and the words in your pictures, and View › Find Similar References shows the ones that look alike. The inspector shows what Vitrine sees, with tags you can keep.
-
-Your AI reads a board the way you do. A link to a board or a folder brings each reference with your captions and notes, and your assistant can look at up to twelve pictures at once. A large board arrives as an outline it reads part by part, and it gets the source of a code reference instead of guessing from a picture. Start a new chat with your agent after updating so it picks up the new tools. The canvas now names the agent at work: Cursor, Grok, Gemini CLI and many more.
-
-Settings has a window. ⌘, opens your pass, the canvas’s look, Reading, Magic Capture permissions, browser page access and your agent connections. Snapping and trackpad haptics are now remembered between launches.
-
-Folders. ⌘G with nothing selected makes an empty folder, and one reference is enough to start one. An empty folder stays on the board until you delete it.
-
-Put a canvas away. Archive Canvas, in a canvas’s menu, takes it off your list and keeps everything on it; ⌘Z brings it straight back. Archived canvases, at the end of the list, opens a screen of its own where you can search them, open one, or restore it.
-
-Steadier pages and boards. Fewer links fail with “403 Forbidden”, web pages saved as a blank picture are photographed again, and thumbnails no longer turn into grey tiles or flicker when you zoom out or pan. One ⌘Z undoes a paste, including the references it moved aside.
-
-Before you update: once your library holds a Lottie or a code reference, Vitrine 0.2.2 can’t read it. Stay on 0.3.1, or install it again, and the library opens as before.
-
-Tell me what breaks: reply to your invitation with what you tried, what you expected and what happened.
-
-Apple Silicon and macOS 15 or newer. This beta is signed but not notarized.
-]]></description>
-            <enclosure url="https://github.com/alexandroff-h/vitrine-releases/releases/download/v0.3.1/Vitrine.zip" length="39845650" type="application/octet-stream" sparkle:edSignature="XQwfR6ulFwKK57EqMAK7SlMmCqqNUfqN9LTTa/HYFglJpjLYBdjYHe00Ng/MFEw8ewHJYjYXNRzz0FlVeta4AA=="/>
         </item>
     </channel>
 </rss>
