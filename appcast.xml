@@ -6,6 +6,23 @@
         <description>Updates for Vitrine on macOS.</description>
         <language>en</language>
         <item>
+            <title>0.4.3</title>
+            <pubDate>Wed, 30 Dec 2026 12:20:12 +0200</pubDate>
+            <sparkle:version>4003</sparkle:version>
+            <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[Two fixes for saving references. Please update: Magic Capture didn't work in 0.4.0, 0.4.1 and 0.4.2.
+
+Magic Capture works again. In those versions, pressing the shortcut froze Vitrine instead of saving what was under the pointer. That was my mistake, and I'm sorry. It now saves pictures, videos and text blocks as it should.
+
+Videos from X save as videos again. In mid-December X changed how it shares posts, so Vitrine could no longer read them. The first time you save one, Vitrine may ask to download a free video helper (about 54 MB).
+
+Nothing about your plan or your library changes.
+]]></description>
+            <enclosure url="https://github.com/alexandroff-h/vitrine-releases/releases/download/v0.4.3/Vitrine.zip" length="34644653" type="application/octet-stream" sparkle:edSignature="q+ZVoQR68lfcDYaexeS11/5i0HIv1MgaqcqhhJraO/gmXPpN1iKOE0lCnTKbnmhM0o4XrUaY8raOyONzTHsZCQ=="/>
+        </item>
+        <item>
             <title>0.4.2</title>
             <pubDate>Tue, 29 Dec 2026 14:19:47 +0200</pubDate>
             <sparkle:version>4002</sparkle:version>
@@ -40,27 +57,6 @@ All of it stays on this Mac whatever you choose.
 Stuck on sign-in or a payment? Get help on the sign-in screen writes to me directly.
 ]]></description>
             <enclosure url="https://github.com/alexandroff-h/vitrine-releases/releases/download/v0.4.1/Vitrine.zip" length="34292765" type="application/octet-stream" sparkle:edSignature="p1gB7ywJGhrIN/W+7kWnvDxzD4/VpFkTrUfDch46EKtizjYOCqZo/wN62cQVhxo1tZx0yW1Zp/QwCjQLnw32Dg=="/>
-        </item>
-        <item>
-            <title>0.4.0</title>
-            <pubDate>Sat, 05 Dec 2026 22:36:09 +0200</pubDate>
-            <sparkle:version>4000</sparkle:version>
-            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Vitrine is out, and 0.4.0 is its first paid version. The first time it opens, it asks for your email and sends you a six-digit code. Enter it, and the next 7 days are free with everything in, no card needed.
-
-After the trial, Vitrine Access is $10 a month, $90 a year or $199 once, at joinvitrine.com, and in hryvnia in Ukraine. Until 12 December, Lifetime is $149 with the code LAUNCH. Buy with the same email you signed in with, and Vitrine opens on its own.
-
-Your library stays on your Mac whatever you choose. Without Access, the board is covered, but you can still export every reference as a zip or open the library in Finder.
-
-Beta testers: thank you. You get a discount, and I'll email you the code.
-
-Also in 0.4.0: X links save on networks that only hand out IPv6 addresses, such as an iPhone hotspot. Vitrine is now notarized by Apple, so if you used the beta, macOS may ask once more for Screen Recording and Accessibility.
-
-Stuck on sign-in or a payment? Get help on the sign-in screen writes to me directly.
-]]></description>
-            <enclosure url="https://github.com/alexandroff-h/vitrine-releases/releases/download/v0.4.0/Vitrine.zip" length="34279489" type="application/octet-stream" sparkle:edSignature="1cdudpVjU+mF+S7BxEW6Yn+C0ECfHDLK+TkW56SL+R1TBDYAZgI8aynqLcMPhEcoLhrjpTcSgYZjzn1PlScYAg=="/>
         </item>
     </channel>
 </rss>
